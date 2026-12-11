@@ -60,7 +60,40 @@ button, a, [tabindex] { -webkit-tap-highlight-color: transparent; }
 .button .icon { width: 20px; height: 20px; }
 .button-gold { background: #dbbf8e; color: #1d231b; --chat-detail: #dbbf8e; }
 .button-gold:hover { background: #edcf98; --chat-detail: #edcf98; }
-.hero .button { margin-top: 25px; }
+.hero-contacts { display: flex; align-items: stretch; gap: 12px; margin-top: 24px; }
+.hero-contacts .button { color: #fff8eb; background: #172720b3; border: 1px solid #b9a887; --chat-detail: #172720; }
+.hero-contacts .button:hover { background: #264035; --chat-detail: #264035; }
+.phone-hero {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  padding: 10px 19px 11px 12px;
+  min-height: 65px;
+  border: 1px solid #f1d7a6;
+  border-radius: 8px;
+  color: #262219;
+  background: #e6c999;
+  box-shadow: 0 5px 18px #0a130d3d;
+}
+.phone-hero:hover { background: #f0d6a6; }
+.phone-hero-icon {
+  display: grid;
+  flex: 0 0 41px;
+  height: 41px;
+  place-items: center;
+  border-radius: 50%;
+  background: #322b20;
+  color: #f4dfb9;
+}
+.phone-hero-icon .icon { width: 23px; height: 23px; }
+.phone-hero-copy { display: grid; gap: 2px; }
+.phone-hero-label { color: #554630; font-size: 12px; line-height: 1.25; font-weight: 800; letter-spacing: .025em; }
+.phone-hero-number {
+  font: 800 clamp(25px, 3vw, 35px)/1.06 system-ui, sans-serif;
+  letter-spacing: -.045em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
 
 .contact-wrap { position: relative; margin-top: -50px; z-index: 1; }
 .contact-panel { display: grid; grid-template-columns: 151px minmax(0, 1fr); gap: 15px; align-items: center; padding: 17px; border: 1px solid #897550; border-radius: 13px; background: #182b23; color: white; box-shadow: 0 10px 25px #192b2320; }
@@ -74,6 +107,7 @@ button, a, [tabindex] { -webkit-tap-highlight-color: transparent; }
 .contact-item strong { font-size: 15px; font-weight: 800; letter-spacing: -.03em; }
 .contact-item small { font-size: 12px; margin-top: 5px; }
 .phone { background: #eee3cc; color: #403521; }
+.contact-item.phone small { font-weight: 750; }
 .kakao { background: #fae352; color: #272213; --chat-detail: #fae352; }
 .line { background: #cce8d2; color: #1b4c31; }
 .qr { background: #fffdf6; color: #293329; }
@@ -159,11 +193,14 @@ body:has(dialog[open]) { overflow: hidden; }
   .brand strong { font-size: 20px; }
   .brand small { font-size: 8px; margin-top: 5px; }
   .hero { background-image: linear-gradient(90deg, #101f19ef, #101f1980 75%, #101f1952), linear-gradient(0deg, #101f19a0, transparent 75%), url("./assets/hero.webp"); background-position: center, center, 62% center; }
-  .hero-inner { min-height: 342px; padding-block: 40px 57px; }
+  .hero-inner { min-height: 342px; padding-block: 35px 57px; }
   .hero .eyebrow { font-size: 12px; }
   .hero h1 { font-size: clamp(39px, 9.6vw, 59px); margin-block: 17px 15px; line-height: 1.14; }
   .hero-description { font-size: 14px; line-height: 1.65; }
-  .hero .button { margin-top: 20px; }
+  .hero-contacts { display: grid; grid-template-columns: 1fr; justify-items: start; gap: 9px; margin-top: 16px; }
+  .hero-contacts .button { min-height: 41px; padding: 7px 13px; font-size: 13px; }
+  .phone-hero { min-height: 62px; width: min(100%, 289px); gap: 10px; }
+  .phone-hero-number { font-size: clamp(27px, 8vw, 33px); }
   .contact-wrap { margin-top: -28px; }
   .contact-panel { grid-template-columns: minmax(0, 1fr); padding: 10px; gap: 9px; border-radius: 10px; }
   .contact-intro { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 2px 3px 0; }
@@ -203,6 +240,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .mobile-dock { position: fixed; z-index: 3; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; inset: auto 0 0; padding: 7px 10px calc(7px + env(safe-area-inset-bottom)); background: #172920; color: #f7f3e7; box-shadow: 0 -3px 12px #17292031; }
   .mobile-dock a, .mobile-dock button { display: flex; min-height: 48px; flex-direction: column; align-items: center; justify-content: center; gap: 1px; border: 0; border-radius: 5px; font-size: 12px; font-weight: 750; }
   .mobile-dock button { background: #20382d; }
+  .mobile-dock .quick-phone { background: #ead8b4; color: #30281b; }
   .mobile-dock .icon { width: 20px; height: 20px; }
   .mobile-dock [data-open="line-dialog"] { color: #b9e2c2; }
 }

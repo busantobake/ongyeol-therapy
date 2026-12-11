@@ -42,8 +42,14 @@
       <div class="wrap hero-inner">
         <p class="eyebrow"><span></span> 부산 토닥이 · 여성 전용 바디케어</p>
         <h1 id="hero-title">바쁜 하루 끝,<br><em>온전히 쉬는 시간.</em></h1>
-        <p class="hero-description">컨디션에 맞춰 고르는 부산 프라이빗 테라피.<br>원하는 코스와 시간대를 카카오톡으로 문의하세요.</p>
-        <a class="button button-gold" href="https://open.kakao.com/o/sYEateFi"><svg class="icon"><use href="#i-chat"></use></svg> 카카오톡으로 문의</a>
+        <p class="hero-description">컨디션에 맞춰 고르는 부산 프라이빗 테라피.<br>코스와 시간대는 전화나 카카오톡으로 문의하세요.</p>
+        <div class="hero-contacts">
+          <a class="phone-hero" href="tel:01059184501">
+            <span class="phone-hero-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+            <span class="phone-hero-copy"><span class="phone-hero-label">전화 상담</span><strong class="phone-hero-number">010-5918-4501</strong></span>
+          </a>
+          <a class="button" href="https://open.kakao.com/o/sYEateFi"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg> 카카오톡으로 문의</a>
+        </div>
       </div>
     </section>
 
@@ -54,7 +60,7 @@
           <p>편한 채널로 연결하세요</p>
         </div>
         <div class="contact-actions">
-          <button class="contact-item phone" type="button" data-open="phone-dialog"><svg class="icon"><use href="#i-phone"></use></svg><span><strong>전화 상담</strong><small>연결 준비 중</small></span></button>
+          <a class="contact-item phone" href="tel:01059184501"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><span><strong>전화 상담</strong><small>010-5918-4501</small></span></a>
           <a class="contact-item kakao" href="https://open.kakao.com/o/sYEateFi"><svg class="icon"><use href="#i-chat"></use></svg><span><strong>카카오톡</strong><small>오픈채팅 바로가기</small></span></a>
           <button class="contact-item line" type="button" data-open="line-dialog"><svg class="icon"><use href="#i-line"></use></svg><span><strong>LINE 문의</strong><small>연결 준비 중</small></span></button>
           <button class="contact-item qr" type="button" data-open="qr-dialog"><img src="./assets/kakao-qr.png" alt="" width="49" height="49"><svg class="icon"><use href="#i-qr"></use></svg><span><strong>QR 코드</strong><small>카카오톡 QR 확대</small></span></button>
@@ -139,17 +145,12 @@
   </footer>
 
   <nav class="mobile-dock" aria-label="빠른 문의">
-    <button type="button" data-open="phone-dialog"><svg class="icon"><use href="#i-phone"></use></svg>전화</button>
+    <a class="quick-phone" href="tel:01059184501" aria-label="010-5918-4501로 전화"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>전화</a>
     <a class="kakao" href="https://open.kakao.com/o/sYEateFi"><svg class="icon"><use href="#i-chat"></use></svg>카카오톡</a>
     <button type="button" data-open="line-dialog"><svg class="icon"><use href="#i-line"></use></svg>LINE</button>
     <button type="button" data-open="qr-dialog"><svg class="icon"><use href="#i-qr"></use></svg>QR</button>
   </nav>
 
-  <dialog id="phone-dialog" class="dialog" aria-labelledby="phone-title">
-    <form method="dialog"><button class="close" aria-label="닫기"><svg class="icon"><use href="#i-close"></use></svg></button></form>
-    <h2 id="phone-title">전화 연결 준비 중</h2><p>전화번호가 확정되면 이 버튼에서 바로 전화를 걸 수 있습니다.</p>
-    <a class="button kakao" href="https://open.kakao.com/o/sYEateFi">카카오톡으로 문의</a>
-  </dialog>
   <dialog id="line-dialog" class="dialog" aria-labelledby="line-title">
     <form method="dialog"><button class="close" aria-label="닫기"><svg class="icon"><use href="#i-close"></use></svg></button></form>
     <h2 id="line-title">LINE 연결 준비 중</h2><p>LINE 주소가 확정되면 이 버튼에서 바로 채팅을 열 수 있습니다.</p>
